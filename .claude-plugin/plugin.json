@@ -1,0 +1,11 @@
+{
+  "name": "tabletop-workshop",
+  "version": "0.1.0",
+  "description": "A D&D 5e and 5.5e workshop for homebrew writers and DMs: balance checks, stat blocks, session run sheets, lore consistency checks and conversion from older editions.",
+  "author": {
+    "name": "Nick"
+  },
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": ["dnd", "5e", "5.5e", "ttrpg", "homebrew", "dungeon master", "stat block", "session prep", "worldbuilding"]
+}
